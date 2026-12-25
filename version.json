@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "size": 12518885,
-  "sha256": "813cf45755b80216ab750f58dd7eff0f7f5d980f6bedf593e4ad7201bbaaa21e",
-  "notes": "- Nouvelle page Bonus\n- Ton viseur à l'écran : forme, couleur, taille, et un code à partager (Ctrl+F9 en jeu)\n- Test de réflexes et entraînement à la visée, avec tes records\n- Convertisseur de sensibilité entre 7 jeux\n- Compteur : processeur, carte graphique et heure en option\n- Temps de jeu de la semaine dans Progrès"
+  "version": "1.6.0",
+  "size": 12559874,
+  "sha256": "3753c1bdbd481921a45ec9fd30a2002cafb47dd40b3930a53f8c5909409cb01c",
+  "notes": "- Le coupable des saccades : après une partie, VELOX te dit si un programme en fond tombait en même temps que les saccades\n- Assistant : écris ta question comme tu parles, il te dit quoi faire, quand et pourquoi\n- Température de la carte graphique sur l'accueil, dans le compteur et dans le bilan\n- Cinq looks à changer en un clic : Nuit bleue, Améthyste, Émeraude, Sakura, Carbone\n- 24 trophées et un niveau : ce que tu as déjà fait compte"
 }
