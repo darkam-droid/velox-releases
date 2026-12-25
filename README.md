@@ -2,7 +2,7 @@
 
 Optimisation gaming mesurée pour Windows 10 et 11 (64 bits). **Développé par Darkam.**
 
-**[Télécharger VELOX 1.4.2](https://github.com/darkam-droid/velox-releases/raw/main/installateurs/VELOX_SETUP_1.4.2.exe)**
+**[Télécharger VELOX 1.5.0](https://github.com/darkam-droid/velox-releases/raw/main/installateurs/VELOX_SETUP_1.5.0.exe)**
 
 Ce dépôt contient seulement les installateurs. À partir de la version 1.1, VELOX prévient quand une mise à jour est disponible et l'installe en un clic.
 

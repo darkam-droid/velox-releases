@@ -1,6 +1,6 @@
 {
-  "version": "1.4.2",
-  "size": 12504013,
-  "sha256": "43e1ea8252e1d1686577ac00afd4bf42c3ddf2ef90e4927d0eb4ef48390b413e",
-  "notes": "- La roue est remplacée : ta note se remplit comme un liquide\n- Look « Nuit bleue » animé, en pause quand tu joues\n- Mode Boost automatique quand un jeu démarre (à activer)\n- Bilan de fin de partie, progrès, alerte pilote, profil par jeu et compteur de FPS"
+  "version": "1.5.0",
+  "size": 12518885,
+  "sha256": "813cf45755b80216ab750f58dd7eff0f7f5d980f6bedf593e4ad7201bbaaa21e",
+  "notes": "- Nouvelle page Bonus\n- Ton viseur à l'écran : forme, couleur, taille, et un code à partager (Ctrl+F9 en jeu)\n- Test de réflexes et entraînement à la visée, avec tes records\n- Convertisseur de sensibilité entre 7 jeux\n- Compteur : processeur, carte graphique et heure en option\n- Temps de jeu de la semaine dans Progrès"
 }
