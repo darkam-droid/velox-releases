@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "size": 12559874,
-  "sha256": "3753c1bdbd481921a45ec9fd30a2002cafb47dd40b3930a53f8c5909409cb01c",
-  "notes": "- Le coupable des saccades : après une partie, VELOX te dit si un programme en fond tombait en même temps que les saccades\n- Assistant : écris ta question comme tu parles, il te dit quoi faire, quand et pourquoi\n- Température de la carte graphique sur l'accueil, dans le compteur et dans le bilan\n- Cinq looks à changer en un clic : Nuit bleue, Améthyste, Émeraude, Sakura, Carbone\n- 24 trophées et un niveau : ce que tu as déjà fait compte"
+  "version": "1.6.1",
+  "size": 12568192,
+  "sha256": "8d452605fb88f894eb8df63f3db6e5f34a932c767364a780c5bb18a44e354be3",
+  "notes": "- Un vrai overlay en jeu : FPS, 1 % low, courbe des saccades, processeur, carte graphique, température et mémoire (Ctrl+F8)\n- Le viseur (Ctrl+F9) et l'overlay marchent dans n'importe quel jeu : appuie sur la touche, VELOX le reconnaît et s'en souvient\n- Rocket League, THE FINALS, Marvel Rivals, PUBG et d'autres sont détectés tout seuls\n- La note : le liquide bouge à nouveau, même à 100\n- Counter-Strike 2 : la correction tient, le point ne revient plus à chaque analyse"
 }
