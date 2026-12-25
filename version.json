@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "size": 10367068,
-  "sha256": "a3b95be4967b79e5b0d3e89723aeedd6befadadfc8732befa36e23df1f643c96",
-  "notes": "- Première mise à jour automatique de VELOX\n- Correction : l'interface s'affiche toujours dans la bonne version\n- Fenêtre de mise à jour plus claire"
+  "version": "1.4.0",
+  "size": 12441154,
+  "sha256": "fa17cc157f642dbe4efeeb24ad0a6bf655d4da8f9f7f4a24721e20f42800ecc8",
+  "notes": "- Nouveau look\n- VELOX est un vrai programme : plus de Python visible\n- Mode Boost automatique quand un jeu démarre (à activer)\n- Bilan de fin de partie : FPS, saccades, ce qui freine\n- Progrès : courbes de ton PC et de tes jeux, alerte si un pilote fait perdre des FPS\n- Un profil par jeu et un compteur de FPS à l'écran\n- Image de tes résultats à partager\n- Correction du bouton du mode Boost"
 }
