@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "size": 12550138,
-  "sha256": "652c4cad970095cac6bdce6adf793df1bc9c1ecf1f09ec89fa479bd9ba1f3f2b",
-  "notes": "- Les preuves : VELOX teste un réglage sur tes vraies parties, avec et sans, garde ce qui aide et remet le reste comme avant (Optimiser, onglet Preuves)\n- L'accueil se remplit partie après partie, puis affiche ton gain prouvé\n- Une image à partager avec ton gain et le nombre de parties\n- « Tout optimiser » décoche les réglages déjà testés qui ne t'aident pas\n- L'assistant sait répondre sur les preuves\n- Tes réglages, tes mesures et tes trophées sont conservés"
+  "version": "2.2.0",
+  "size": 12572878,
+  "sha256": "30f20897183914b550e0b12d02c829446a970f65acf2620245062844f0229a4a",
+  "notes": "- La touche « Ça rame » : Ctrl+F7 quand ça lague, et VELOX te dit après la partie si ça venait de ton PC, de ta connexion ou du jeu\n- Meilleur serveur : ton ping vers 7 villes, et où choisir la bonne dans tes jeux (page Réseau)\n- Suivi de rang : note ton rang en deux clics, à côté de tes FPS\n- Une alerte si un nouveau pilote te fait perdre des FPS, seulement quand la perte est plus grande que le hasard\n- Un programme qui te fait saccader souvent est signalé, avec un bouton pour le fermer quand tu joues\n- Tes réglages, tes mesures, tes preuves et tes trophées sont conservés"
 }
