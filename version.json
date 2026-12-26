@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "size": 12517385,
-  "sha256": "768aaef9f992765a18df42a3142c60c351a3f2f677685d7ceb8063eefa33e2e0",
-  "notes": "- Menu entièrement refait : 6 pages au lieu de 9, et un accueil en forme de cuve qui se remplit quand ton PC est bien réglé\n- Ctrl+K : trouve une page, un jeu ou un réglage en tapant son nom\n- L'assistant s'ouvre depuis n'importe quelle page\n- Une fiche par jeu : tes parties, tes FPS, tes conseils et ton profil au même endroit\n- Annuler une correction se fait en un clic, juste à côté\n- Tes réglages, tes mesures et tes trophées sont conservés"
+  "version": "2.1.0",
+  "size": 12550138,
+  "sha256": "652c4cad970095cac6bdce6adf793df1bc9c1ecf1f09ec89fa479bd9ba1f3f2b",
+  "notes": "- Les preuves : VELOX teste un réglage sur tes vraies parties, avec et sans, garde ce qui aide et remet le reste comme avant (Optimiser, onglet Preuves)\n- L'accueil se remplit partie après partie, puis affiche ton gain prouvé\n- Une image à partager avec ton gain et le nombre de parties\n- « Tout optimiser » décoche les réglages déjà testés qui ne t'aident pas\n- L'assistant sait répondre sur les preuves\n- Tes réglages, tes mesures et tes trophées sont conservés"
 }
