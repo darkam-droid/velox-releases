@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "size": 12568192,
-  "sha256": "8d452605fb88f894eb8df63f3db6e5f34a932c767364a780c5bb18a44e354be3",
-  "notes": "- Un vrai overlay en jeu : FPS, 1 % low, courbe des saccades, processeur, carte graphique, température et mémoire (Ctrl+F8)\n- Le viseur (Ctrl+F9) et l'overlay marchent dans n'importe quel jeu : appuie sur la touche, VELOX le reconnaît et s'en souvient\n- Rocket League, THE FINALS, Marvel Rivals, PUBG et d'autres sont détectés tout seuls\n- La note : le liquide bouge à nouveau, même à 100\n- Counter-Strike 2 : la correction tient, le point ne revient plus à chaque analyse"
+  "version": "2.0.0",
+  "size": 12517385,
+  "sha256": "768aaef9f992765a18df42a3142c60c351a3f2f677685d7ceb8063eefa33e2e0",
+  "notes": "- Menu entièrement refait : 6 pages au lieu de 9, et un accueil en forme de cuve qui se remplit quand ton PC est bien réglé\n- Ctrl+K : trouve une page, un jeu ou un réglage en tapant son nom\n- L'assistant s'ouvre depuis n'importe quelle page\n- Une fiche par jeu : tes parties, tes FPS, tes conseils et ton profil au même endroit\n- Annuler une correction se fait en un clic, juste à côté\n- Tes réglages, tes mesures et tes trophées sont conservés"
 }
